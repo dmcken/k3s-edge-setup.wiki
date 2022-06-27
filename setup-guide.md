@@ -1,0 +1,30 @@
+Setup guide:
+
+Requirements:
+* K3S - base
+* Longhorn - persistent storage cluster
+* Calico - CNI for service / cluster
+* Rancher - GUI Management tool
+
+1. Install k3s:\
+`
+curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="--flannel-backend=none 
+    --disable-network-policy 
+    --cluster-cidr=172.30.0.0/16" 
+    sh -s - server --cluster-init
+`\
+or:\
+`
+curl -sfL https://get.k3s.io | K3S_URL=https://<server ip of master>:6443 K3S_TOKEN=mytoken sh -
+`
+
+2. Install Calico:
+
+
+3. Install Longhorn:\
+`
+kubectl apply -f https://raw.githubusercontent.com/longhorn/longhorn/master/deploy/longhorn.yaml
+`
+
+
+
