@@ -1,11 +1,12 @@
-Setup guide:
+# Setup guide:
 
-Requirements:
+## Requirements:
 * K3S - base
 * Longhorn - persistent storage cluster
 * Calico - CNI for service / cluster
 * Rancher - GUI Management tool
 
+## Installation:
 1. Install k3s:\
 `
 curl -sfL https://get.k3s.io | INSTALL_K3S_EXEC="--flannel-backend=none 
