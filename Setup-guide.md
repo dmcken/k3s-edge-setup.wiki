@@ -35,7 +35,7 @@ kubectl apply -f https://raw.githubusercontent.com/longhorn/longhorn/master/depl
 To install rancher front end
 `
 
-## Installation multi-node:
+## Installation multi node:
 1. Install k3s:\
 Server:\
 `
