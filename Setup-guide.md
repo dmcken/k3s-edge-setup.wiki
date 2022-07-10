@@ -20,7 +20,10 @@ Or add node:\
 curl -sfL https://get.k3s.io | K3S_URL=https://<server ip of master>:6443 K3S_TOKEN=mytoken sh -
 `
 
-2. Install Calico:
+2. Install Calico:\
+`
+Calico install
+`
 
 
 3. Install Longhorn:\
