@@ -27,6 +27,9 @@ curl -sfL https://get.k3s.io | K3S_URL=https://<server ip of master>:6443 K3S_TO
 `
 kubectl apply -f https://raw.githubusercontent.com/longhorn/longhorn/master/deploy/longhorn.yaml
 `
-
+3. Install Rancher:\
+`
+To install rancher front end
+`
 
 
