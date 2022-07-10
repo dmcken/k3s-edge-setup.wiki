@@ -54,7 +54,7 @@ curl -sfL https://get.k3s.io | K3S_KUBECONFIG_MODE="644" \
 kubectl create -f https://projectcalico.docs.tigera.io/manifests/tigera-operator.yaml
 kubectl create -f https://projectcalico.docs.tigera.io/manifests/custom-resources.yaml
 
-_To check if its running:_
+To check if its running:
 watch kubectl get pods --all-namespaces
 kubectl get nodes -o wide
 `
